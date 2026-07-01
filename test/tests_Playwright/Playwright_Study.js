@@ -50,3 +50,6 @@ test('Test 3', async ({ page }) => {
 // 1.npm init " Crea el package.json"_____Es como el archivo cédula.
 // 2.npm install @playwright/test, recordemos que node_modules "Es una carpeta enorme donde npm guarda todas las librerías descargadas.", package-lock.json "Guarda las versiones exactas de las dependencias para que todos los miembros del equipo usen las mismas." 
 // Playwright nos genera los reportes en HTML
+
+//------------------------------//\\----------------------------------------
+//git remote -v " Me indica este comando, si esta o no conectado a git hub"
