@@ -53,3 +53,4 @@ test('Test 3', async ({ page }) => {
 
 //------------------------------//\\----------------------------------------
 //git remote -v " Me indica este comando, si esta o no conectado a git hub"
+// git branch -M main "Cambia el nombre de la rama de master a main"
